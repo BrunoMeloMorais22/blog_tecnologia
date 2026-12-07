@@ -50,6 +50,10 @@ app.get("/alterar_senha", (req, res) => {
     res.sendFile(path.join(__dirname, "/public/html/alterar_senha.html"))
 })
 
+
+app.get('/categoria.html', (req, res) => {
+    res.sendFile(path.join(__dirname, '/public/html/categoria.html'));
+});
 app.use(errorHandler)
 
 module.exports = app;

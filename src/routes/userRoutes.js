@@ -5,7 +5,8 @@ const rateLimit = require("../middleware/rateLimiter")
 const auth = require("../middleware/auth")
 const authorize = require("../middleware/authorize")
 const uploadPerfil = require("../middleware/uploadPerfil")
-
+console.log('iniciando')
+    
 router.post("/create_user", userController.createUser)
 router.post("/login_user", rateLimit, userController.loginUser)
 router.get("/perfil/meus_posts", auth, userController.perfilPosts)
