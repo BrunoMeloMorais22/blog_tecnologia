@@ -158,7 +158,7 @@ async function abrirMenu(event, id) {
 }
 
 document.addEventListener("click", (event) => {
-    if(!event.target.closest("menu-container")){
+    if(!event.target.closest(".menu-container")){
         document.querySelectorAll(".menu-opcoes").forEach(menu => {
             menu.classList.remove("ativo")
         })

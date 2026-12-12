@@ -19,7 +19,7 @@
 
         <nav id="navegacao">
             <a href="/" data-i18n="geral.inicio">Início</a>
-            <a href="" data-i18n="geral.categoria">Categorias</a>
+            <a href="#categoria" data-i18n="geral.categoria">Categorias</a>
             <a href="" data-i18n="geral.sobre">Sobre</a>
             <a href="" data-i18n="geral.contato">Contato</a>
         </nav>
@@ -33,17 +33,42 @@
     <hr>
 
     <section id="introducao">
-        <div id="titulo">
-            <h1 data-i18n="geral.frase_efeito">Tecnologia que transforma ideias</h1>
-            <p data-i18n="geral.descricao">Crie seu post, artigos, experiências sobre programação e o universo da tecnologia</p>
-        </div>
+    <div id="titulo">
+        <span class="hero-tag">
+            <i class="fa-solid fa-code"></i>
+            COMUNIDADE DE DESENVOLVEDORES
+        </span>
 
-        <div id="calltoaction">
-            <button><a href="/criar_post" data-i18n="geral.criar_post">Criar post</a></button>
-            <button><a href="/artigos" data-i18n="geral.explorar_artigos">Explorar artigos</a></button>
-            <button data-i18n="geral.ver_categorias">Ver categorias</button>
-        </div>
-    </section>
+        <h1>
+            Tecnologia que transforma
+            <span>ideias em realidade.</span>
+        </h1>
+
+        <p>
+            Compartilhe conhecimento, publique seus artigos,
+            descubra novas tecnologias e evolua junto com
+            uma comunidade de desenvolvedores.
+        </p>
+    </div>
+
+    <div id="calltoaction">
+        <a href="/criar_post" class="hero-btn primary">
+            Criar publicação
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+        <a href="/artigos" class="hero-btn secondary">
+            Explorar artigos
+        </a>
+
+        <a href="#categoria" class="hero-link">
+            Conhecer categorias
+            <i class="fa-solid fa-chevron-down"></i>
+        </a>
+    </div>
+
+    <div class="hero-decoration"></div>
+</section>
 
     <button class="botao-menu" onclick="abrirFechar()" id="botaoMenu">
         ☰
@@ -113,9 +138,15 @@
     </aside>
 
     <section class="explorar-section">
-        <div class="explorar-header">
-            <h2>Explore a comunidade</h2>
-            <p>Encontre conteúdo, compartilhe conhecimento e descubra novas tecnologias</p>
+        <div class="explorar-header" id="categoria">
+        <span class="section-tag">EXPLORE O DEV BLOG</span>
+
+        <h2>Explore a comunidade</h2>
+
+        <p>
+            Encontre conteúdo, compartilhe conhecimento
+            e descubra novas tecnologias.
+        </p>
         </div>
 
         <div class="categorias-container">
@@ -177,12 +208,29 @@
         </div>
     </section>
 
-    <section class="posts-section">
-        <h1 data-i18n="geral.posts_publicados">Posts publicados</h1>
-        <p data-i18n="geral.comunidade">Veja o que a comunidade está compartilhando</p>
+    <section class="posts-section" id="posts">
 
-        <div id="cards"></div>
-    </section>
+    <div class="posts-header">
+        <div>
+            <span class="section-tag">CONHECIMENTO COMPARTILHADO</span>
+
+            <h2>Últimas publicações</h2>
+
+            <p>
+                Descubra ideias, experiências e conteúdos
+                compartilhados pela comunidade.
+            </p>
+        </div>
+
+        <a href="/artigos" class="posts-explore">
+            Explorar todos
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+    </div>
+
+    <div id="cards"></div>
+
+</section>
 
     <footer class="footer">
         <div class="footer-container">
