@@ -1,5 +1,5 @@
 
-const API_URL = "https://blog-tecnologia-ifup.onrender.com";
+const API_URL = `https://blog-tecnologia-ifup.onrender.com`;
 
 const slug = new URLSearchParams(window.location.search).get("slug");
 
